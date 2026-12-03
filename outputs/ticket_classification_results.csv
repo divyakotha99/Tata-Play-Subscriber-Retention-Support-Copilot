@@ -1,0 +1,439 @@
+ticket_id,subscriber_id,true_category,predicted_category,strategy
+T0001,TP02169,cancellation,unclassified,Weak Prompt
+T0002,TP01419,billing,unclassified,Weak Prompt
+T0003,TP01581,cancellation,unclassified,Weak Prompt
+T0004,TP01501,signal,unclassified,Weak Prompt
+T0005,TP02291,billing,unclassified,Weak Prompt
+T0006,TP01801,cancellation,unclassified,Weak Prompt
+T0007,TP01333,billing,unclassified,Weak Prompt
+T0008,TP01481,billing,unclassified,Weak Prompt
+T0009,TP01998,cancellation,unclassified,Weak Prompt
+T0010,TP00113,plan_change,unclassified,Weak Prompt
+T0011,TP00236,signal,unclassified,Weak Prompt
+T0012,TP01509,signal,unclassified,Weak Prompt
+T0013,TP01492,cancellation,unclassified,Weak Prompt
+T0014,TP00139,plan_change,unclassified,Weak Prompt
+T0015,TP00322,plan_change,unclassified,Weak Prompt
+T0016,TP02074,signal,unclassified,Weak Prompt
+T0017,TP01832,plan_change,unclassified,Weak Prompt
+T0019,TP01529,signal,unclassified,Weak Prompt
+T0020,TP00153,billing,unclassified,Weak Prompt
+T0021,TP01984,plan_change,unclassified,Weak Prompt
+T0022,TP01941,billing,unclassified,Weak Prompt
+T0023,TP00259,plan_change,unclassified,Weak Prompt
+T0024,TP00974,plan_change,unclassified,Weak Prompt
+T0025,TP01607,billing,unclassified,Weak Prompt
+T0026,TP00210,billing,unclassified,Weak Prompt
+T0027,TP00282,cancellation,unclassified,Weak Prompt
+T0028,TP01583,cancellation,unclassified,Weak Prompt
+T0029,TP02107,billing,unclassified,Weak Prompt
+T0030,TP02135,billing,unclassified,Weak Prompt
+T0031,TP02298,billing,unclassified,Weak Prompt
+T0032,TP02125,billing,unclassified,Weak Prompt
+T0033,TP01777,signal,unclassified,Weak Prompt
+T0034,TP00916,plan_change,unclassified,Weak Prompt
+T0035,TP00656,billing,unclassified,Weak Prompt
+T0036,TP00348,signal,unclassified,Weak Prompt
+T0037,TP01960,signal,unclassified,Weak Prompt
+T0038,TP01720,cancellation,unclassified,Weak Prompt
+T0039,TP02161,cancellation,unclassified,Weak Prompt
+T0040,TP02201,plan_change,unclassified,Weak Prompt
+T0041,TP01253,plan_change,unclassified,Weak Prompt
+T0042,TP00794,cancellation,unclassified,Weak Prompt
+T0043,TP00189,billing,unclassified,Weak Prompt
+T0044,TP01312,plan_change,unclassified,Weak Prompt
+T0045,TP02231,plan_change,unclassified,Weak Prompt
+T0046,TP00979,signal,unclassified,Weak Prompt
+T0047,TP01639,cancellation,unclassified,Weak Prompt
+T0048,TP00597,plan_change,unclassified,Weak Prompt
+T0049,TP00782,billing,unclassified,Weak Prompt
+T0050,TP00507,signal,unclassified,Weak Prompt
+T0051,TP01731,plan_change,unclassified,Weak Prompt
+T0052,TP00895,signal,unclassified,Weak Prompt
+T0053,TP02222,plan_change,unclassified,Weak Prompt
+T0054,TP01440,billing,unclassified,Weak Prompt
+T0055,TP02116,plan_change,unclassified,Weak Prompt
+T0056,TP02237,signal,unclassified,Weak Prompt
+T0057,TP00049,plan_change,unclassified,Weak Prompt
+T0058,TP01671,billing,unclassified,Weak Prompt
+T0060,TP01414,plan_change,unclassified,Weak Prompt
+T0061,TP00034,signal,unclassified,Weak Prompt
+T0062,TP01923,billing,unclassified,Weak Prompt
+T0063,TP02033,cancellation,unclassified,Weak Prompt
+T0064,TP02094,plan_change,unclassified,Weak Prompt
+T0065,TP00811,billing,unclassified,Weak Prompt
+T0066,TP02255,signal,unclassified,Weak Prompt
+T0067,TP02208,billing,unclassified,Weak Prompt
+T0068,TP01395,billing,unclassified,Weak Prompt
+T0069,TP01179,signal,unclassified,Weak Prompt
+T0070,TP01811,billing,unclassified,Weak Prompt
+T0071,TP00835,billing,unclassified,Weak Prompt
+T0072,TP02326,plan_change,unclassified,Weak Prompt
+T0073,TP02314,cancellation,unclassified,Weak Prompt
+T0074,TP00804,cancellation,unclassified,Weak Prompt
+T0075,TP00755,signal,unclassified,Weak Prompt
+T0076,TP00860,plan_change,unclassified,Weak Prompt
+T0077,TP00478,signal,unclassified,Weak Prompt
+T0078,TP01460,billing,unclassified,Weak Prompt
+T0079,TP00842,billing,unclassified,Weak Prompt
+T0080,TP02193,plan_change,unclassified,Weak Prompt
+T0081,TP00572,signal,unclassified,Weak Prompt
+T0082,TP00727,cancellation,unclassified,Weak Prompt
+T0083,TP01158,billing,unclassified,Weak Prompt
+T0084,TP01904,plan_change,unclassified,Weak Prompt
+T0085,TP00663,plan_change,unclassified,Weak Prompt
+T0086,TP00992,cancellation,unclassified,Weak Prompt
+T0087,TP01158,plan_change,unclassified,Weak Prompt
+T0088,TP00045,plan_change,unclassified,Weak Prompt
+T0089,TP01423,billing,unclassified,Weak Prompt
+T0090,TP02146,plan_change,unclassified,Weak Prompt
+T0091,TP00708,billing,unclassified,Weak Prompt
+T0092,TP01801,billing,unclassified,Weak Prompt
+T0093,TP02218,signal,unclassified,Weak Prompt
+T0094,TP00991,cancellation,unclassified,Weak Prompt
+T0095,TP01212,signal,unclassified,Weak Prompt
+T0096,TP00285,billing,unclassified,Weak Prompt
+T0097,TP01307,billing,unclassified,Weak Prompt
+T0098,TP01581,plan_change,unclassified,Weak Prompt
+T0099,TP01699,billing,unclassified,Weak Prompt
+T0100,TP01171,signal,unclassified,Weak Prompt
+T0101,TP00552,signal,unclassified,Weak Prompt
+T0102,TP01370,signal,unclassified,Weak Prompt
+T0103,TP00071,signal,unclassified,Weak Prompt
+T0105,TP01672,billing,unclassified,Weak Prompt
+T0106,TP01749,billing,unclassified,Weak Prompt
+T0107,TP00407,signal,unclassified,Weak Prompt
+T0108,TP00703,plan_change,unclassified,Weak Prompt
+T0109,TP01183,plan_change,unclassified,Weak Prompt
+T0110,TP00447,signal,unclassified,Weak Prompt
+T0111,TP00821,signal,unclassified,Weak Prompt
+T0112,TP01756,cancellation,unclassified,Weak Prompt
+T0113,TP01288,signal,unclassified,Weak Prompt
+T0114,TP01498,cancellation,unclassified,Weak Prompt
+T0115,TP00170,cancellation,unclassified,Weak Prompt
+T0116,TP01172,billing,unclassified,Weak Prompt
+T0117,TP02296,signal,unclassified,Weak Prompt
+T0118,TP01751,billing,unclassified,Weak Prompt
+T0119,TP01224,cancellation,unclassified,Weak Prompt
+T0120,TP01583,billing,unclassified,Weak Prompt
+T0121,TP01005,plan_change,unclassified,Weak Prompt
+T0122,TP01273,plan_change,unclassified,Weak Prompt
+T0123,TP02331,billing,unclassified,Weak Prompt
+T0124,TP01181,signal,unclassified,Weak Prompt
+T0125,TP01794,billing,unclassified,Weak Prompt
+T0126,TP01045,billing,unclassified,Weak Prompt
+T0127,TP00750,plan_change,unclassified,Weak Prompt
+T0128,TP00693,plan_change,unclassified,Weak Prompt
+T0129,TP02293,cancellation,unclassified,Weak Prompt
+T0130,TP00610,billing,unclassified,Weak Prompt
+T0131,TP01256,billing,unclassified,Weak Prompt
+T0132,TP01092,signal,unclassified,Weak Prompt
+T0133,TP00477,billing,unclassified,Weak Prompt
+T0134,TP02137,cancellation,unclassified,Weak Prompt
+T0135,TP02029,billing,unclassified,Weak Prompt
+T0136,TP02248,signal,unclassified,Weak Prompt
+T0137,TP00639,cancellation,unclassified,Weak Prompt
+T0138,TP00801,billing,unclassified,Weak Prompt
+T0139,TP02382,plan_change,unclassified,Weak Prompt
+T0140,TP01063,billing,unclassified,Weak Prompt
+T0142,TP00669,signal,unclassified,Weak Prompt
+T0143,TP00881,cancellation,unclassified,Weak Prompt
+T0144,TP01416,signal,unclassified,Weak Prompt
+T0145,TP01441,billing,unclassified,Weak Prompt
+T0146,TP00019,billing,unclassified,Weak Prompt
+T0147,TP00659,plan_change,unclassified,Weak Prompt
+T0148,TP01274,billing,unclassified,Weak Prompt
+T0149,TP01838,plan_change,unclassified,Weak Prompt
+T0150,TP02338,billing,unclassified,Weak Prompt
+T0001,TP02169,cancellation,cancellation,Zero-Shot
+T0002,TP01419,billing,billing,Zero-Shot
+T0003,TP01581,cancellation,cancellation,Zero-Shot
+T0004,TP01501,signal,signal,Zero-Shot
+T0005,TP02291,billing,billing,Zero-Shot
+T0006,TP01801,cancellation,cancellation,Zero-Shot
+T0007,TP01333,billing,plan_change,Zero-Shot
+T0008,TP01481,billing,billing,Zero-Shot
+T0009,TP01998,cancellation,signal,Zero-Shot
+T0010,TP00113,plan_change,signal,Zero-Shot
+T0011,TP00236,signal,signal,Zero-Shot
+T0012,TP01509,signal,signal,Zero-Shot
+T0013,TP01492,cancellation,cancellation,Zero-Shot
+T0014,TP00139,plan_change,plan_change,Zero-Shot
+T0015,TP00322,plan_change,plan_change,Zero-Shot
+T0016,TP02074,signal,signal,Zero-Shot
+T0017,TP01832,plan_change,plan_change,Zero-Shot
+T0019,TP01529,signal,signal,Zero-Shot
+T0020,TP00153,billing,billing,Zero-Shot
+T0021,TP01984,plan_change,plan_change,Zero-Shot
+T0022,TP01941,billing,plan_change,Zero-Shot
+T0023,TP00259,plan_change,signal,Zero-Shot
+T0024,TP00974,plan_change,plan_change,Zero-Shot
+T0025,TP01607,billing,billing,Zero-Shot
+T0026,TP00210,billing,billing,Zero-Shot
+T0027,TP00282,cancellation,cancellation,Zero-Shot
+T0028,TP01583,cancellation,cancellation,Zero-Shot
+T0029,TP02107,billing,billing,Zero-Shot
+T0030,TP02135,billing,plan_change,Zero-Shot
+T0031,TP02298,billing,billing,Zero-Shot
+T0032,TP02125,billing,billing,Zero-Shot
+T0033,TP01777,signal,signal,Zero-Shot
+T0034,TP00916,plan_change,plan_change,Zero-Shot
+T0035,TP00656,billing,billing,Zero-Shot
+T0036,TP00348,signal,signal,Zero-Shot
+T0037,TP01960,signal,signal,Zero-Shot
+T0038,TP01720,cancellation,cancellation,Zero-Shot
+T0039,TP02161,cancellation,cancellation,Zero-Shot
+T0040,TP02201,plan_change,plan_change,Zero-Shot
+T0041,TP01253,plan_change,billing,Zero-Shot
+T0042,TP00794,cancellation,signal,Zero-Shot
+T0043,TP00189,billing,billing,Zero-Shot
+T0044,TP01312,plan_change,plan_change,Zero-Shot
+T0045,TP02231,plan_change,signal,Zero-Shot
+T0046,TP00979,signal,signal,Zero-Shot
+T0047,TP01639,cancellation,cancellation,Zero-Shot
+T0048,TP00597,plan_change,plan_change,Zero-Shot
+T0049,TP00782,billing,billing,Zero-Shot
+T0050,TP00507,signal,signal,Zero-Shot
+T0051,TP01731,plan_change,plan_change,Zero-Shot
+T0052,TP00895,signal,signal,Zero-Shot
+T0053,TP02222,plan_change,plan_change,Zero-Shot
+T0054,TP01440,billing,billing,Zero-Shot
+T0055,TP02116,plan_change,signal,Zero-Shot
+T0056,TP02237,signal,signal,Zero-Shot
+T0057,TP00049,plan_change,plan_change,Zero-Shot
+T0058,TP01671,billing,billing,Zero-Shot
+T0060,TP01414,plan_change,plan_change,Zero-Shot
+T0061,TP00034,signal,signal,Zero-Shot
+T0062,TP01923,billing,billing,Zero-Shot
+T0063,TP02033,cancellation,cancellation,Zero-Shot
+T0064,TP02094,plan_change,plan_change,Zero-Shot
+T0065,TP00811,billing,billing,Zero-Shot
+T0066,TP02255,signal,signal,Zero-Shot
+T0067,TP02208,billing,billing,Zero-Shot
+T0068,TP01395,billing,billing,Zero-Shot
+T0069,TP01179,signal,signal,Zero-Shot
+T0070,TP01811,billing,billing,Zero-Shot
+T0071,TP00835,billing,billing,Zero-Shot
+T0072,TP02326,plan_change,plan_change,Zero-Shot
+T0073,TP02314,cancellation,signal,Zero-Shot
+T0074,TP00804,cancellation,cancellation,Zero-Shot
+T0075,TP00755,signal,signal,Zero-Shot
+T0076,TP00860,plan_change,plan_change,Zero-Shot
+T0077,TP00478,signal,signal,Zero-Shot
+T0078,TP01460,billing,billing,Zero-Shot
+T0079,TP00842,billing,billing,Zero-Shot
+T0080,TP02193,plan_change,signal,Zero-Shot
+T0081,TP00572,signal,signal,Zero-Shot
+T0082,TP00727,cancellation,cancellation,Zero-Shot
+T0083,TP01158,billing,plan_change,Zero-Shot
+T0084,TP01904,plan_change,plan_change,Zero-Shot
+T0085,TP00663,plan_change,plan_change,Zero-Shot
+T0086,TP00992,cancellation,cancellation,Zero-Shot
+T0087,TP01158,plan_change,plan_change,Zero-Shot
+T0088,TP00045,plan_change,plan_change,Zero-Shot
+T0089,TP01423,billing,billing,Zero-Shot
+T0090,TP02146,plan_change,plan_change,Zero-Shot
+T0091,TP00708,billing,billing,Zero-Shot
+T0092,TP01801,billing,billing,Zero-Shot
+T0093,TP02218,signal,signal,Zero-Shot
+T0094,TP00991,cancellation,signal,Zero-Shot
+T0095,TP01212,signal,signal,Zero-Shot
+T0096,TP00285,billing,plan_change,Zero-Shot
+T0097,TP01307,billing,plan_change,Zero-Shot
+T0098,TP01581,plan_change,plan_change,Zero-Shot
+T0099,TP01699,billing,billing,Zero-Shot
+T0100,TP01171,signal,signal,Zero-Shot
+T0101,TP00552,signal,signal,Zero-Shot
+T0102,TP01370,signal,signal,Zero-Shot
+T0103,TP00071,signal,signal,Zero-Shot
+T0105,TP01672,billing,plan_change,Zero-Shot
+T0106,TP01749,billing,billing,Zero-Shot
+T0107,TP00407,signal,signal,Zero-Shot
+T0108,TP00703,plan_change,signal,Zero-Shot
+T0109,TP01183,plan_change,plan_change,Zero-Shot
+T0110,TP00447,signal,signal,Zero-Shot
+T0111,TP00821,signal,signal,Zero-Shot
+T0112,TP01756,cancellation,signal,Zero-Shot
+T0113,TP01288,signal,signal,Zero-Shot
+T0114,TP01498,cancellation,cancellation,Zero-Shot
+T0115,TP00170,cancellation,cancellation,Zero-Shot
+T0116,TP01172,billing,billing,Zero-Shot
+T0117,TP02296,signal,signal,Zero-Shot
+T0118,TP01751,billing,billing,Zero-Shot
+T0119,TP01224,cancellation,cancellation,Zero-Shot
+T0120,TP01583,billing,plan_change,Zero-Shot
+T0121,TP01005,plan_change,plan_change,Zero-Shot
+T0122,TP01273,plan_change,signal,Zero-Shot
+T0123,TP02331,billing,billing,Zero-Shot
+T0124,TP01181,signal,signal,Zero-Shot
+T0125,TP01794,billing,billing,Zero-Shot
+T0126,TP01045,billing,billing,Zero-Shot
+T0127,TP00750,plan_change,plan_change,Zero-Shot
+T0128,TP00693,plan_change,signal,Zero-Shot
+T0129,TP02293,cancellation,cancellation,Zero-Shot
+T0130,TP00610,billing,billing,Zero-Shot
+T0131,TP01256,billing,billing,Zero-Shot
+T0132,TP01092,signal,signal,Zero-Shot
+T0133,TP00477,billing,billing,Zero-Shot
+T0134,TP02137,cancellation,cancellation,Zero-Shot
+T0135,TP02029,billing,billing,Zero-Shot
+T0136,TP02248,signal,signal,Zero-Shot
+T0137,TP00639,cancellation,signal,Zero-Shot
+T0138,TP00801,billing,billing,Zero-Shot
+T0139,TP02382,plan_change,plan_change,Zero-Shot
+T0140,TP01063,billing,billing,Zero-Shot
+T0142,TP00669,signal,signal,Zero-Shot
+T0143,TP00881,cancellation,cancellation,Zero-Shot
+T0144,TP01416,signal,signal,Zero-Shot
+T0145,TP01441,billing,billing,Zero-Shot
+T0146,TP00019,billing,billing,Zero-Shot
+T0147,TP00659,plan_change,plan_change,Zero-Shot
+T0148,TP01274,billing,billing,Zero-Shot
+T0149,TP01838,plan_change,plan_change,Zero-Shot
+T0150,TP02338,billing,billing,Zero-Shot
+T0001,TP02169,cancellation,cancellation,Few-Shot
+T0002,TP01419,billing,billing,Few-Shot
+T0003,TP01581,cancellation,cancellation,Few-Shot
+T0004,TP01501,signal,signal,Few-Shot
+T0005,TP02291,billing,billing,Few-Shot
+T0006,TP01801,cancellation,cancellation,Few-Shot
+T0007,TP01333,billing,billing,Few-Shot
+T0008,TP01481,billing,billing,Few-Shot
+T0009,TP01998,cancellation,cancellation,Few-Shot
+T0010,TP00113,plan_change,plan_change,Few-Shot
+T0011,TP00236,signal,signal,Few-Shot
+T0012,TP01509,signal,signal,Few-Shot
+T0013,TP01492,cancellation,cancellation,Few-Shot
+T0014,TP00139,plan_change,plan_change,Few-Shot
+T0015,TP00322,plan_change,plan_change,Few-Shot
+T0016,TP02074,signal,signal,Few-Shot
+T0017,TP01832,plan_change,plan_change,Few-Shot
+T0019,TP01529,signal,signal,Few-Shot
+T0020,TP00153,billing,billing,Few-Shot
+T0021,TP01984,plan_change,plan_change,Few-Shot
+T0022,TP01941,billing,billing,Few-Shot
+T0023,TP00259,plan_change,plan_change,Few-Shot
+T0024,TP00974,plan_change,plan_change,Few-Shot
+T0025,TP01607,billing,billing,Few-Shot
+T0026,TP00210,billing,billing,Few-Shot
+T0027,TP00282,cancellation,cancellation,Few-Shot
+T0028,TP01583,cancellation,cancellation,Few-Shot
+T0029,TP02107,billing,billing,Few-Shot
+T0030,TP02135,billing,billing,Few-Shot
+T0031,TP02298,billing,billing,Few-Shot
+T0032,TP02125,billing,billing,Few-Shot
+T0033,TP01777,signal,signal,Few-Shot
+T0034,TP00916,plan_change,plan_change,Few-Shot
+T0035,TP00656,billing,billing,Few-Shot
+T0036,TP00348,signal,signal,Few-Shot
+T0037,TP01960,signal,signal,Few-Shot
+T0038,TP01720,cancellation,cancellation,Few-Shot
+T0039,TP02161,cancellation,cancellation,Few-Shot
+T0040,TP02201,plan_change,plan_change,Few-Shot
+T0041,TP01253,plan_change,billing,Few-Shot
+T0042,TP00794,cancellation,cancellation,Few-Shot
+T0043,TP00189,billing,billing,Few-Shot
+T0044,TP01312,plan_change,plan_change,Few-Shot
+T0045,TP02231,plan_change,plan_change,Few-Shot
+T0046,TP00979,signal,signal,Few-Shot
+T0047,TP01639,cancellation,cancellation,Few-Shot
+T0048,TP00597,plan_change,plan_change,Few-Shot
+T0049,TP00782,billing,billing,Few-Shot
+T0050,TP00507,signal,signal,Few-Shot
+T0051,TP01731,plan_change,plan_change,Few-Shot
+T0052,TP00895,signal,signal,Few-Shot
+T0053,TP02222,plan_change,plan_change,Few-Shot
+T0054,TP01440,billing,billing,Few-Shot
+T0055,TP02116,plan_change,plan_change,Few-Shot
+T0056,TP02237,signal,signal,Few-Shot
+T0057,TP00049,plan_change,plan_change,Few-Shot
+T0058,TP01671,billing,billing,Few-Shot
+T0060,TP01414,plan_change,plan_change,Few-Shot
+T0061,TP00034,signal,signal,Few-Shot
+T0062,TP01923,billing,billing,Few-Shot
+T0063,TP02033,cancellation,cancellation,Few-Shot
+T0064,TP02094,plan_change,plan_change,Few-Shot
+T0065,TP00811,billing,billing,Few-Shot
+T0066,TP02255,signal,signal,Few-Shot
+T0067,TP02208,billing,billing,Few-Shot
+T0068,TP01395,billing,billing,Few-Shot
+T0069,TP01179,signal,signal,Few-Shot
+T0070,TP01811,billing,billing,Few-Shot
+T0071,TP00835,billing,billing,Few-Shot
+T0072,TP02326,plan_change,plan_change,Few-Shot
+T0073,TP02314,cancellation,cancellation,Few-Shot
+T0074,TP00804,cancellation,cancellation,Few-Shot
+T0075,TP00755,signal,signal,Few-Shot
+T0076,TP00860,plan_change,plan_change,Few-Shot
+T0077,TP00478,signal,signal,Few-Shot
+T0078,TP01460,billing,billing,Few-Shot
+T0079,TP00842,billing,billing,Few-Shot
+T0080,TP02193,plan_change,plan_change,Few-Shot
+T0081,TP00572,signal,signal,Few-Shot
+T0082,TP00727,cancellation,cancellation,Few-Shot
+T0083,TP01158,billing,billing,Few-Shot
+T0084,TP01904,plan_change,plan_change,Few-Shot
+T0085,TP00663,plan_change,plan_change,Few-Shot
+T0086,TP00992,cancellation,cancellation,Few-Shot
+T0087,TP01158,plan_change,plan_change,Few-Shot
+T0088,TP00045,plan_change,plan_change,Few-Shot
+T0089,TP01423,billing,billing,Few-Shot
+T0090,TP02146,plan_change,plan_change,Few-Shot
+T0091,TP00708,billing,billing,Few-Shot
+T0092,TP01801,billing,billing,Few-Shot
+T0093,TP02218,signal,signal,Few-Shot
+T0094,TP00991,cancellation,signal,Few-Shot
+T0095,TP01212,signal,signal,Few-Shot
+T0096,TP00285,billing,billing,Few-Shot
+T0097,TP01307,billing,billing,Few-Shot
+T0098,TP01581,plan_change,plan_change,Few-Shot
+T0099,TP01699,billing,billing,Few-Shot
+T0100,TP01171,signal,signal,Few-Shot
+T0101,TP00552,signal,signal,Few-Shot
+T0102,TP01370,signal,signal,Few-Shot
+T0103,TP00071,signal,signal,Few-Shot
+T0105,TP01672,billing,billing,Few-Shot
+T0106,TP01749,billing,billing,Few-Shot
+T0107,TP00407,signal,signal,Few-Shot
+T0108,TP00703,plan_change,plan_change,Few-Shot
+T0109,TP01183,plan_change,plan_change,Few-Shot
+T0110,TP00447,signal,cancellation,Few-Shot
+T0111,TP00821,signal,signal,Few-Shot
+T0112,TP01756,cancellation,cancellation,Few-Shot
+T0113,TP01288,signal,signal,Few-Shot
+T0114,TP01498,cancellation,cancellation,Few-Shot
+T0115,TP00170,cancellation,cancellation,Few-Shot
+T0116,TP01172,billing,billing,Few-Shot
+T0117,TP02296,signal,signal,Few-Shot
+T0118,TP01751,billing,billing,Few-Shot
+T0119,TP01224,cancellation,cancellation,Few-Shot
+T0120,TP01583,billing,billing,Few-Shot
+T0121,TP01005,plan_change,plan_change,Few-Shot
+T0122,TP01273,plan_change,plan_change,Few-Shot
+T0123,TP02331,billing,billing,Few-Shot
+T0124,TP01181,signal,signal,Few-Shot
+T0125,TP01794,billing,billing,Few-Shot
+T0126,TP01045,billing,billing,Few-Shot
+T0127,TP00750,plan_change,plan_change,Few-Shot
+T0128,TP00693,plan_change,plan_change,Few-Shot
+T0129,TP02293,cancellation,cancellation,Few-Shot
+T0130,TP00610,billing,billing,Few-Shot
+T0131,TP01256,billing,billing,Few-Shot
+T0132,TP01092,signal,signal,Few-Shot
+T0133,TP00477,billing,billing,Few-Shot
+T0134,TP02137,cancellation,cancellation,Few-Shot
+T0135,TP02029,billing,billing,Few-Shot
+T0136,TP02248,signal,cancellation,Few-Shot
+T0137,TP00639,cancellation,cancellation,Few-Shot
+T0138,TP00801,billing,billing,Few-Shot
+T0139,TP02382,plan_change,plan_change,Few-Shot
+T0140,TP01063,billing,billing,Few-Shot
+T0142,TP00669,signal,signal,Few-Shot
+T0143,TP00881,cancellation,cancellation,Few-Shot
+T0144,TP01416,signal,signal,Few-Shot
+T0145,TP01441,billing,billing,Few-Shot
+T0146,TP00019,billing,billing,Few-Shot
+T0147,TP00659,plan_change,plan_change,Few-Shot
+T0148,TP01274,billing,billing,Few-Shot
+T0149,TP01838,plan_change,plan_change,Few-Shot
+T0150,TP02338,billing,billing,Few-Shot

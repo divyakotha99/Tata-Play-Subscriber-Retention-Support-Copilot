@@ -1,0 +1,4 @@
+strategy,correct_predictions,total_tickets,accuracy
+Weak Prompt,0,146,0.0
+Zero-Shot,123,146,0.8424657534246576
+Few-Shot,142,146,0.9726027397260274
